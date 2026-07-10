@@ -1,0 +1,68 @@
+# ========================
+# Java / Maven .gitignore
+# ========================
+
+# Compiled class files
+*.class
+
+# Package files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Maven build output
+target/
+
+# Maven wrapper (if not used)
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE files - IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# IDE files - Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# IDE files - VS Code
+.vscode/
+
+# IDE files - NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Log files
+*.log
+logs/
+
+# Runtime generated config overrides
+database.properties
+!src/main/resources/database.properties
+
+# Remember me login persistence
+remember.properties
+
+# Antigravity / Gemini IDE metadata
+.gemini/
+.agents/
